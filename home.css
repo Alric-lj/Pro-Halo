@@ -226,10 +226,8 @@ html:not(.js) .flip-tabs { display: none; }
 .sky-r { display: flex; align-items: center; gap: 10px; color: var(--fg-2); }
 .sky-r + .sky-r { margin-top: 8px; }
 .sky-sw { width: 22px; height: 22px; border-radius: 6px; flex: none; }
-.sky-r--bad { display: none; color: var(--fg); }
 .sky-v { margin-top: 10px !important; color: var(--fg); }
 .sky-n { font-variant-numeric: tabular-nums; }
-.sky.is-bad .sky-r--bad { display: flex; }
 @media (prefers-reduced-motion: reduce) { .sky-pic img { transition: none; } }
 html:not(.js) .sky-tabs { display: none; }
 @media (max-width: 700px) {
