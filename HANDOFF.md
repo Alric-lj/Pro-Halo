@@ -145,6 +145,12 @@ rounds of build, stills and zero-context critics. Ledger: `cook/ROUNDS.md` (loca
   Halo Pro (fjord, lights, column, water; one switch) · Bright areas keep their colour (ridge: as opened, red blur, Halo Pro;
   backlit hair) · Beside Lightroom's Halation (each test bar, Lightroom 10.0 Spread 0 beside Halo Pro Super 8, three measured
   numbers) · Mist · Workflow chain and rows · Price.
+- Owner, 10 Dec: the sky section ("The sky keeps its colour.", #light) is the USP. Only the Halo Pro picture shows as you
+  scroll; a switch swaps in the "Common halation effect" (our own red blur, ridge-blur.jpg) on click or tap. A colour meter
+  follows the mouse or finger and reads the colour there in as opened, Halo Pro and the common effect, sampled live from the
+  three JPEGs. Never show the red blur as an equal panel: scrolling past, it read as a look the app offers. No settings in
+  this section's captions; the hero, gallery and mist captions keep theirs (owner). home.css is linked with ?v=…; bump it
+  when home.css changes, or browsers keep the old file.
 - Owner, 14 Nov: the bars are enough for Lightroom (no photo needed); campaign photos, lamps, a 32-bit file and mist come later.
 - Critic averages levelled at about 6.5/10 (imagery about 5); every reader asked for those missing photographs.
 
