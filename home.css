@@ -210,8 +210,27 @@ html:not(.js) .flip-tabs { display: none; }
 .qa > summary::after { content: "+"; font-size: 24px; color: var(--fg-2); flex: none; }
 .qa[open] > summary::after { content: "\2212"; }
 .qa p { margin: 0 0 24px; color: var(--fg-2); max-width: 46em; }
-/* verdict pair: the wrong way beside Halo Pro, marked on the picture so it reads without the caption */
-.vd { position: relative; }
-.vd-b { position: absolute; left: 14px; top: 14px; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 980px; font: 500 var(--t-small)/1 var(--sans); }
-.vd-b--no { background: rgba(22, 22, 23, .8); color: var(--fg-2); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-.vd-b--yes { background: var(--fg); color: #000; }
+/* sky comparison: Halo Pro with the sky's colour pinned on it; the red-glow filter swaps in only when asked for */
+.sky { margin: 56px 0 0; }
+.sky-frame { position: relative; }
+.sky-pic { position: relative; border-radius: 14px; overflow: hidden; background: #000; }
+.sky-pic img { display: block; width: 100%; }
+.sky-pic img:not(.is-on) { position: absolute; inset: 0; opacity: 0; }
+.sky-pic img { transition: opacity .3s; }
+.sky-tabs { position: absolute; left: 16px; top: 16px; margin: 0; z-index: 2; background: rgba(22, 22, 23, .78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.sky-pin { position: absolute; left: 58%; top: 52%; width: 22px; height: 22px; margin: -11px 0 0 -11px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .4); }
+.sky-card { position: absolute; left: calc(58% + 24px); top: calc(52% - 60px); min-width: 250px; padding: 14px 16px; border-radius: 14px; background: rgba(22, 22, 23, .86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-size: var(--t-small); }
+.sky-card p { margin: 0; }
+.sky-t { color: var(--fg); font-weight: 500; margin-bottom: 10px !important; }
+.sky-r { display: flex; align-items: center; gap: 10px; color: var(--fg-2); }
+.sky-r + .sky-r { margin-top: 8px; }
+.sky-sw { width: 22px; height: 22px; border-radius: 6px; flex: none; }
+.sky-r--bad { display: none; color: var(--fg); }
+.sky.is-bad .sky-r--bad { display: flex; }
+@media (prefers-reduced-motion: reduce) { .sky-pic img { transition: none; } }
+html:not(.js) .sky-tabs { display: none; }
+@media (max-width: 700px) {
+  .sky-tabs { left: 10px; top: 10px; }
+  .sky-tabs button { padding: 8px 12px; font-size: 13px; }
+  .sky-card { position: static; min-width: 0; margin-top: 12px; background: var(--bg-3); }
+}
