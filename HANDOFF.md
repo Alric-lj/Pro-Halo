@@ -140,6 +140,14 @@ Pro, Pixelmator Pro, Hasselblad, Halide, Linear, Teenage Engineering; kept in th
 rounds of build, stills and zero-context critics. Ledger: `cook/ROUNDS.md` (local).
 
 - Files: `index.html` (built from a data block; edit it directly now) and `home.css` (Inter Tight, black, pill switches).
+- Layout pass (11 Dec 2026, branch `fit-big-screens`): the owner found everything too big on laptops and big screens.
+  Rebuilt on the design kit's frame (owner's copy in ~/Downloads/design-kit/divergent-design; spec kept in this note):
+  one 12-column grid at 1200px, six type tokens (display 54, h2 42, fig 30, lead 20, body 17, small 14 at most),
+  one section rhythm `--sec`, four modules (head row, mirrored picture/text split, figure row, FAQ list). Mist and
+  workflow share one section (`div#workflow` inside `#mist`). Photos crop with a floor (max(360px, 100svh-100px));
+  the sky and the app window never crop, they narrow by whole columns. Phones: a `details` menu. Measured at
+  1512x860: pictures 43-67% of the screen (were up to 111%), page 9.2 screens (was 12.5). Copy, links, FAQ and
+  JSON-LD unchanged. Keep every picture edge on a column line when editing.
   `style.css` stays for `notes.html`. Pictures in `img/cook/`.
 - Sections: hero (facade, halation only, 16 mm, Roll-off 0.5) · the real window (light trails) and three facts · Made with
   Halo Pro (fjord, lights, column, water; one switch) · Bright areas keep their colour (ridge: as opened, red blur, Halo Pro;
